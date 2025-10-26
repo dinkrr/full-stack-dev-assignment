@@ -53,21 +53,101 @@ By completing this assignment, you will:
 - Documentation
 - Final presentation
 
-## 📂 Assignment Structure
+## 📂 Assignment Structure & Navigation
+
+### 📍 **Start Here**
+- **[🚀 Getting Started](00_GETTING_STARTED.md)** - Your entry point and orientation guide
+
+### 📅 **Weekly Timelines** (Day-by-day schedules)
+- **[Week 1: Setup & Fundamentals](timeline/week-01.md)** - Environment setup, JavaScript, React basics
+- **[Week 2: Design & Architecture](timeline/week-02.md)** - Database design, system architecture
+- **[Week 3: Backend Development I](timeline/week-03.md)** - Node.js, Express.js, API development
+- **[Week 4: Backend Development II](timeline/week-04.md)** - Authentication, middleware, security
+- **[Week 5: Frontend Development I](timeline/week-05.md)** - React components, state management
+- **[Week 6: Frontend Development II](timeline/week-06.md)** - UI/UX, API integration
+- **[Week 7: Integration & Features](timeline/week-07.md)** - Full-stack integration, advanced features
+- **[Week 8: Testing & Documentation](timeline/week-08.md)** - Testing strategies, documentation
+- **[Week 9: Final Polish & Submission](timeline/week-09.md)** - Code review, deployment, presentation
+
+### 📋 **Requirements & Design**
+- **[📋 Project Requirements](01_REQUIREMENTS/README.md)** - Functional & non-functional requirements
+- **[🎨 System Architecture](02_DESIGN/01_ARCHITECTURE.md)** - High-level system design
+- **[🖼️ UI Mockups & Design](02_DESIGN/02_UI_MOCKUPS.md)** - User interface specifications
+- **[🔌 API Design](02_DESIGN/03_API_DESIGN.md)** - RESTful API specifications
+
+### 🗄️ **Database & Backend**
+- **[🗄️ Database Schema](03_DATABASE/01_SCHEMA_DESIGN.md)** - ERD, tables, relationships
+- **[⚙️ Database Setup](03_DATABASE/02_SETUP_GUIDE.md)** - Installation and configuration
+- **[🚀 Backend Setup](04_BACKEND/01_SETUP.md)** - Express.js server configuration
+
+### 💻 **Frontend Development**
+- **[⚛️ Frontend Setup](05_FRONTEND/01_SETUP.md)** - React application setup
+- **[📱 Layout Components](05_FRONTEND/02_LAYOUT.md)** - App layout and navigation
+- **[🧩 UI Components](05_FRONTEND/03_COMPONENTS.md)** - Reusable component library
+- **[📄 Pages Implementation](05_FRONTEND/04_PAGES.md)** - Main application pages
+- **[🔗 API Integration](05_FRONTEND/05_INTEGRATION.md)** - Frontend-backend connectivity
+
+### 🧪 **Integration & Testing**
+- **[🧪 API Testing](06_INTEGRATION/01_API_TESTING.md)** - Integration testing strategies
+- **[✅ Unit Testing](07_TESTING/01_UNIT_TESTS.md)** - Component and service testing
+
+### 🚀 **Deployment & Evaluation**
+- **[☁️ Production Setup](08_DEPLOYMENT/01_PRODUCTION_SETUP.md)** - Docker and deployment configuration
+- **[🌐 Cloud Platforms](08_DEPLOYMENT/02_CLOUD_PLATFORMS.md)** - AWS, GCP, Azure deployment guides
+- **[📊 Monitoring](08_DEPLOYMENT/03_MONITORING.md)** - Application monitoring and observability
+- **[📊 Grading Rubric](09_EVALUATION/01_RUBRIC.md)** - Assessment criteria and point system
+- **[📅 Weekly Checkpoints](09_EVALUATION/02_CHECKPOINTS.md)** - Deliverables and deadlines
+
+### 📚 **Learning Resources**
+- **[📚 Learning Resources](RESOURCES/README.md)** - Comprehensive study materials and tutorials
+
+---
+
+## 🗺️ Assignment Navigation Map
 
 ```
-ASSIGNMENT/
-├── 00_GETTING_STARTED.md          # Start here!
-├── 01_REQUIREMENTS/               # Project requirements
-├── 02_DESIGN/                     # Design documents & diagrams
-├── 03_DATABASE/                   # Database schema & setup
-├── 04_BACKEND/                    # Backend development guide
-├── 05_FRONTEND/                   # Frontend development guide
-├── 06_INTEGRATION/                # Integration tasks
-├── 07_TESTING/                    # Testing guidelines
-├── 08_DEPLOYMENT/                 # Deployment guide
-├── 09_EVALUATION/                 # Self-evaluation checklist
-└── RESOURCES/                     # Learning resources
+📋 MAIN README (You are here!)
+    ├── 🚀 Getting Started ──────────────────┐
+    │                                        │
+    ├── 📅 WEEKLY TIMELINES                  │
+    │   ├── Week 1: Setup & Fundamentals     │
+    │   ├── Week 2: Design & Architecture    │
+    │   ├── Week 3-4: Backend Development    │
+    │   ├── Week 5-6: Frontend Development   │
+    │   ├── Week 7: Integration              │
+    │   ├── Week 8: Testing & Documentation  │
+    │   └── Week 9: Final Polish             │
+    │                                        │
+    ├── 📋 REQUIREMENTS & DESIGN             │
+    │   ├── Project Requirements ────────────┤
+    │   ├── System Architecture ─────────────┤
+    │   ├── UI Mockups ──────────────────────┤
+    │   └── API Design ──────────────────────┤
+    │                                        │
+    ├── 🗄️ DATABASE & BACKEND               │
+    │   ├── Database Schema ─────────────────┤
+    │   ├── Database Setup ──────────────────┤
+    │   └── Backend Setup ───────────────────┤
+    │                                        │
+    ├── 💻 FRONTEND DEVELOPMENT              │
+    │   ├── Frontend Setup ──────────────────┤
+    │   ├── Layout Components ───────────────┤
+    │   ├── UI Components ───────────────────┤
+    │   ├── Pages Implementation ────────────┤
+    │   └── API Integration ─────────────────┤
+    │                                        │
+    ├── 🧪 TESTING & DEPLOYMENT             │
+    │   ├── API Testing ─────────────────────┤
+    │   ├── Unit Testing ────────────────────┤
+    │   ├── Production Setup ────────────────┤
+    │   ├── Cloud Platforms ─────────────────┤
+    │   └── Monitoring ──────────────────────┤
+    │                                        │
+    ├── 📊 EVALUATION                        │
+    │   ├── Grading Rubric ──────────────────┤
+    │   └── Weekly Checkpoints ──────────────┤
+    │                                        │
+    └── 📚 Learning Resources ───────────────┘
 ```
 
 ## 🎓 Grading Criteria (Self-Assessment)
@@ -165,7 +245,14 @@ By December 31, 2025, you should have:
 
 ## 🌟 Ready to Start?
 
-**Next Step:** Open `00_GETTING_STARTED.md` and begin Day 1!
+**Next Step:** Open **[🚀 Getting Started Guide](00_GETTING_STARTED.md)** and begin your journey!
+
+### 📍 **Quick Navigation for Different Needs:**
+- **First time here?** → [🚀 Getting Started](00_GETTING_STARTED.md)
+- **Need requirements?** → [📋 Project Requirements](01_REQUIREMENTS/README.md)
+- **Want to see the timeline?** → [📅 Week 1 Timeline](timeline/week-01.md)
+- **Looking for resources?** → [📚 Learning Resources](RESOURCES/README.md)
+- **Check grading criteria?** → [📊 Grading Rubric](09_EVALUATION/01_RUBRIC.md)
 
 **Remember:** This is not just about building an app - it's about becoming a better software engineer. Take your time, learn deeply, and enjoy the journey!
 

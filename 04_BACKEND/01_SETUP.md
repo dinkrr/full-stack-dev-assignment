@@ -1,14 +1,23 @@
 # Backend Setup Guide - Campus Voice
 
+## 🧭 Navigation
+- **[⬅️ Database Setup](../03_DATABASE/02_SETUP_GUIDE.md)** | **[📋 Main Assignment](../README.md)** | **[➡️ Frontend Setup](../05_FRONTEND/01_SETUP.md)**
+
 ## 🎯 Overview
 
 This guide will help you set up the Express.js backend server for the Campus Voice application, including database connectivity, project structure, and basic server configuration.
+
+### 📚 **Before You Start:**
+- **[🗄️ Database Setup Guide](../03_DATABASE/02_SETUP_GUIDE.md)** - Set up MySQL first
+- **[🎨 System Architecture](../02_DESIGN/01_ARCHITECTURE.md)** - Understand the overall design
+- **[🔌 API Design](../02_DESIGN/03_API_DESIGN.md)** - Review API specifications
+- **[📅 Week 3 Timeline](../timeline/week-03.md)** - Follow daily backend tasks
 
 ## 📋 Prerequisites
 
 - Node.js 14+ installed
 - npm or yarn package manager
-- MySQL database set up (see `03_DATABASE/02_SETUP_GUIDE.md`)
+- MySQL database set up (see **[🗄️ Database Setup Guide](../03_DATABASE/02_SETUP_GUIDE.md)**)
 - Code editor (VS Code recommended)
 
 ## 🚀 Project Initialization
@@ -515,4 +524,22 @@ npm test
 
 ---
 
-**Next**: Proceed to `04_BACKEND/02_REVIEWS_SERVICE.md` to implement the Reviews service layer.
+## 🧭 What's Next?
+
+### **📋 Backend Development Roadmap:**
+1. **[🔌 Study API Design](../02_DESIGN/03_API_DESIGN.md)** - Understand endpoint specifications
+2. **[🧪 API Testing Guide](../06_INTEGRATION/01_API_TESTING.md)** - Learn how to test your APIs
+3. **[📅 Week 4 Timeline](../timeline/week-04.md)** - Continue backend development
+4. **[⚛️ Frontend Setup](../05_FRONTEND/01_SETUP.md)** - Connect frontend to your APIs
+
+### **📚 Additional Resources:**
+- **[📚 Node.js Learning Resources](../RESOURCES/README.md#nodejs--express-resources)** - Study materials
+- **[🧪 Testing Strategies](../07_TESTING/01_UNIT_TESTS.md)** - Backend testing approaches
+- **[📊 Evaluation Criteria](../09_EVALUATION/01_RUBRIC.md)** - How backend work is graded
+
+### **🛟 Need Help?**
+- **Common issues?** Check troubleshooting section above
+- **Want examples?** Review the **[📚 Learning Resources](../RESOURCES/README.md)** 
+- **Stuck on concepts?** Follow the **[📅 Week 3 Timeline](../timeline/week-03.md)** for daily guidance
+
+**Next Step**: Build your first API endpoints and connect to the database!

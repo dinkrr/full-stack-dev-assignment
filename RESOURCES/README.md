@@ -1,5 +1,7 @@
 # Learning Resources - Campus Voice Assignment
 
+> **Navigation:** [📋 Main README](../README.md) | [🚀 Getting Started](../00_GETTING_STARTED.md) | [📅 Timeline Overview](../timeline/week-01.md) | [📊 Evaluation](../09_EVALUATION/01_RUBRIC.md)
+
 ## 📚 Overview
 
 Comprehensive collection of learning resources organized by technology stack, skill level, and learning type to support the Campus Voice project development.

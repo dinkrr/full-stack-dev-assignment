@@ -1,6 +1,15 @@
 # Week 2 — Design & Architecture (Nov 8-14, 2025)
 
+## 🧭 Navigation
+- **[⬅️ Week 1](week-01.md)** | **[📋 Main Assignment](../README.md)** | **[➡️ Week 3](week-03.md)**
+
 **Focus:** Translate requirements into design artefacts, solidify architecture, plan database schema, document APIs, and set up project management workflows.
+
+### 📚 **Key Documents for This Week:**
+- **[🎨 System Architecture](../02_DESIGN/01_ARCHITECTURE.md)** - Architecture patterns and design
+- **[🗄️ Database Schema Design](../03_DATABASE/01_SCHEMA_DESIGN.md)** - ERD and data modeling
+- **[🖼️ UI Mockups](../02_DESIGN/02_UI_MOCKUPS.md)** - Interface design and wireframes
+- **[🔌 API Design](../02_DESIGN/03_API_DESIGN.md)** - RESTful API specifications
 
 ---
 
@@ -48,9 +57,29 @@
 
 ---
 
-**End-of-Week Checklist**
-- [ ] Architecture, ERD, wireframes, API spec, and project plan stored in repo.
-- [ ] Project board populated with actionable tasks.
-- [ ] Git workflow documented and used for at least one branch.
-- [ ] Backend scaffold ready for implementation in Week 3.
-- [ ] Self-assessment saved under `logs/week-02.md`.
+## ✅ End-of-Week Checklist
+- [ ] Architecture, ERD, wireframes, API spec, and project plan stored in repo
+- [ ] Project board populated with actionable tasks
+- [ ] Git workflow documented and used for at least one branch
+- [ ] Backend scaffold ready for implementation in Week 3
+- [ ] Self-assessment saved under `logs/week-02.md`
+
+## 🧭 Week Navigation
+- **[⬅️ Week 1: Setup & Fundamentals](week-01.md)** - Previous week's work
+- **[➡️ Week 3: Backend Development I](week-03.md)** - Continue to backend development
+- **[📋 Main Assignment](../README.md)** - Return to assignment overview
+- **[📚 Learning Resources](../RESOURCES/README.md)** - Additional study materials
+
+## 🎯 Next Week Preview
+**[Week 3](week-03.md)** focuses on:
+- Express.js server setup and configuration
+- Database connectivity and ORM setup  
+- Building RESTful API endpoints
+- Implementing CRUD operations for reviews and complaints
+
+### **📚 Preparation for Week 3:**
+- **[🚀 Backend Setup Guide](../04_BACKEND/01_SETUP.md)** - Review before starting
+- **[🗄️ Database Setup](../03_DATABASE/02_SETUP_GUIDE.md)** - Ensure database is ready
+- **[🔌 API Design](../02_DESIGN/03_API_DESIGN.md)** - Reference your API specifications
+
+**Ready for Week 3?** → **[Continue to Week 3: Backend Development I](week-03.md)**

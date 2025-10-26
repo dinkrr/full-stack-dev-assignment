@@ -1,5 +1,7 @@
 # Database Setup Guide - Campus Voice
 
+> **Navigation:** [📋 Main README](../README.md) | [🗄️ Database Schema](01_SCHEMA_DESIGN.md) | [⚙️ Backend Setup](../04_BACKEND/01_SETUP.md) | [📅 Week 2 Timeline](../timeline/week-02.md)
+
 ## 🎯 Overview
 
 This guide will walk you through setting up the MySQL database for the Campus Voice application, from installation to data insertion.
@@ -452,4 +454,14 @@ ANALYZE TABLE students, reviews, complaints;
 
 ---
 
-**Next Steps**: Proceed to backend setup (`04_BACKEND/01_SETUP.md`) to connect your Express.js application to the database.
+## 🔗 What's Next?
+
+| **Immediate Next Steps** | **Related Documentation** |
+|--------------------------|----------------------------|
+| 🔧 [Backend Setup](../04_BACKEND/01_SETUP.md) | Connect Express.js to your database |
+| 📊 [API Testing](../07_TESTING/01_API_TESTING.md) | Test database connections |
+| 📅 [Week 3 Timeline](../timeline/week-03.md) | Continue with backend development |
+
+---
+
+> **Quick Navigation:** [🔙 Previous: Schema Design](01_SCHEMA_DESIGN.md) | [📋 Main README](../README.md) | [➡️ Next: Backend Setup](../04_BACKEND/01_SETUP.md)

@@ -1,9 +1,17 @@
 # Campus Voice Assignment - Evaluation Rubric
 
+## 🧭 Navigation
+- **[⬅️ Main Assignment](../README.md)** | **[🚀 Getting Started](../00_GETTING_STARTED.md)** | **[➡️ Weekly Checkpoints](02_CHECKPOINTS.md)**
+
 ## 📊 Overall Assessment Framework
 
 ### **Total Points: 1000**
 **Pass Mark: 600 points (60%)**
+
+### 📚 **Related Evaluation Documents:**
+- **[📅 Weekly Checkpoints](02_CHECKPOINTS.md)** - Deliverables and deadlines for each week
+- **[📋 Project Requirements](../01_REQUIREMENTS/README.md)** - What you're being evaluated on
+- **[📅 Timeline Files](../timeline/week-01.md)** - Daily tasks that feed into evaluation
 
 ---
 
@@ -364,4 +372,24 @@
 
 ---
 
-**Next**: Proceed to `09_EVALUATION/02_CHECKPOINTS.md` for detailed weekly checkpoint requirements and deadlines.
+## 🧭 Using This Rubric
+
+### **📋 How to Track Your Progress:**
+1. **Review weekly criteria** before starting each week's work
+2. **Self-assess regularly** using the point descriptions
+3. **Focus on excellent criteria** to maximize your score
+4. **Address weak areas** before checkpoint deadlines
+
+### **📚 Resources to Help You Succeed:**
+- **[📅 Weekly Checkpoints](02_CHECKPOINTS.md)** - Specific deliverables and deadlines
+- **[📅 Timeline Files](../timeline/week-01.md)** - Daily tasks aligned with evaluation criteria  
+- **[📚 Learning Resources](../RESOURCES/README.md)** - Study materials for each technology
+- **[🚀 Getting Started Guide](../00_GETTING_STARTED.md)** - Orientation and success tips
+
+### **🎯 Success Strategy:**
+- **Start each week strong** - Early planning leads to excellent execution
+- **Document as you go** - Don't wait until the end to create documentation
+- **Test thoroughly** - Quality assurance prevents point deductions
+- **Ask for help early** - Use resources and communities when stuck
+
+**Next Step**: Review **[📅 Weekly Checkpoints](02_CHECKPOINTS.md)** for specific deliverables and deadlines.
