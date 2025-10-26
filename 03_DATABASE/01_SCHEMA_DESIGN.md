@@ -1,5 +1,7 @@
 # Database Schema Design - Campus Voice
 
+> **Navigation:** [📋 Main README](../README.md) | [🗄️ Database Setup](02_SETUP_GUIDE.md) | [🏗️ Architecture](../02_DESIGN/01_ARCHITECTURE.md) | [⚙️ Backend Setup](../04_BACKEND/01_SETUP.md)
+
 ## 🎯 Database Design Overview
 
 The Campus Voice database follows relational database principles with proper normalization, referential integrity, and optimized indexing for performance.

@@ -1,6 +1,14 @@
 # Week 1 — Setup & Fundamentals (Nov 1-7, 2025)
 
+## 🧭 Navigation
+- **[⬅️ Getting Started](../00_GETTING_STARTED.md)** | **[📋 Main Assignment](../README.md)** | **[➡️ Week 2](week-02.md)**
+
 **Focus:** Establish the development environment, learn modern JavaScript, explore React basics, get familiar with Express, and begin working with MySQL.
+
+### 📚 **Key Resources for This Week:**
+- **[📋 Project Requirements](../01_REQUIREMENTS/README.md)** - What you'll be building
+- **[📚 Learning Resources](../RESOURCES/README.md)** - Study materials and tutorials
+- **[🎨 System Architecture](../02_DESIGN/01_ARCHITECTURE.md)** - Understanding the big picture
 
 ---
 
@@ -47,8 +55,29 @@
 
 ---
 
-**End-of-Week Checklist**
-- [ ] Dev environment fully configured on local machine.
+## ✅ End-of-Week Checklist
+- [ ] Dev environment fully configured on local machine
+- [ ] Node.js, npm, VS Code, Git, and MySQL installed and working
+- [ ] GitHub repository created with initial project structure
+- [ ] Basic React app running successfully
+- [ ] Express server responding to HTTP requests
+- [ ] MySQL database created with sample data
+- [ ] All daily tasks completed and committed to Git
+
+## 🧭 Week Navigation
+- **[⬅️ Getting Started Guide](../00_GETTING_STARTED.md)** - Return to orientation
+- **[➡️ Week 2: Design & Architecture](week-02.md)** - Continue to next week
+- **[📚 Learning Resources](../RESOURCES/README.md)** - Additional study materials
+- **[❓ Need Help?](../RESOURCES/README.md#getting-help--support)** - Support and troubleshooting
+
+## 🎯 Next Week Preview
+**[Week 2](week-02.md)** focuses on:
+- System architecture and design patterns
+- Database schema design and relationships  
+- Understanding MVC and REST API principles
+- Planning your application structure
+
+**Ready for Week 2?** → **[Continue to Week 2: Design & Architecture](week-02.md)**
 - [ ] JavaScript fundamentals refreshed with modern syntax.
 - [ ] Basic understanding of React, Express, and MySQL established.
 - [ ] GitHub repository created with initial commits.

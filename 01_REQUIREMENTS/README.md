@@ -1,8 +1,17 @@
 # Campus Voice - Project Requirements
 
-## 📋 Overview
+## 🧭 Navigation
+- **[⬅️ Back to Main](../README.md)** | **[� Getting Started](../00_GETTING_STARTED.md)** | **[➡️ System Design](../02_DESIGN/01_ARCHITECTURE.md)**
+
+## �📋 Overview
 
 Campus Voice is a social platform for college students to share reviews and complaints about campus facilities. The application aims to create transparency and improve campus life by providing a centralized platform for student feedback.
+
+### 🎯 **Related Documentation**
+- **[🎨 System Architecture](../02_DESIGN/01_ARCHITECTURE.md)** - How the system will be built
+- **[🖼️ UI Mockups](../02_DESIGN/02_UI_MOCKUPS.md)** - What the interface will look like  
+- **[🔌 API Design](../02_DESIGN/03_API_DESIGN.md)** - Backend API specifications
+- **[🗄️ Database Schema](../03_DATABASE/01_SCHEMA_DESIGN.md)** - Data structure and relationships
 
 ## 🎯 Functional Requirements
 
@@ -247,5 +256,19 @@ Campus Voice is a social platform for college students to share reviews and comp
 - Advanced analytics dashboard
 
 ---
+
+## 🧭 What's Next?
+
+### **📋 Implementation Roadmap:**
+1. **[🎨 Review System Design](../02_DESIGN/01_ARCHITECTURE.md)** - Understand the technical architecture
+2. **[🗄️ Design the Database](../03_DATABASE/01_SCHEMA_DESIGN.md)** - Plan data structure and relationships
+3. **[🚀 Set up Backend](../04_BACKEND/01_SETUP.md)** - Configure Express.js server and APIs
+4. **[⚛️ Build Frontend](../05_FRONTEND/01_SETUP.md)** - Create React application and components
+5. **[📅 Follow Timeline](../timeline/week-01.md)** - Start with Week 1 daily tasks
+
+### **📚 Need Help?**
+- **[📚 Learning Resources](../RESOURCES/README.md)** - Tutorials and study materials
+- **[📊 Grading Rubric](../09_EVALUATION/01_RUBRIC.md)** - How your work will be evaluated
+- **[📅 Weekly Checkpoints](../09_EVALUATION/02_CHECKPOINTS.md)** - Deliverables and deadlines
 
 **Note**: This requirements document serves as the foundation for the Campus Voice application. All development should align with these specifications.

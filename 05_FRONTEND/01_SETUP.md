@@ -1,14 +1,23 @@
 # Frontend Setup Guide - Campus Voice
 
+## 🧭 Navigation
+- **[⬅️ Backend Setup](../04_BACKEND/01_SETUP.md)** | **[📋 Main Assignment](../README.md)** | **[➡️ Layout Components](02_LAYOUT.md)**
+
 ## 🎯 Overview
 
 This guide will help you set up the React.js frontend for the Campus Voice application, including project initialization, dependency installation, and basic structure setup.
+
+### 📚 **Before You Start:**
+- **[🚀 Backend Setup](../04_BACKEND/01_SETUP.md)** - Backend server should be running
+- **[🖼️ UI Mockups](../02_DESIGN/02_UI_MOCKUPS.md)** - Review interface design
+- **[🔌 API Design](../02_DESIGN/03_API_DESIGN.md)** - Understand API endpoints
+- **[📅 Week 5 Timeline](../timeline/week-05.md)** - Follow daily frontend tasks
 
 ## 📋 Prerequisites
 
 - Node.js 14+ installed
 - npm or yarn package manager
-- Backend server set up and running (see `04_BACKEND/01_SETUP.md`)
+- Backend server set up and running (see **[🚀 Backend Setup](../04_BACKEND/01_SETUP.md)**)
 - Code editor (VS Code recommended)
 
 ## 🚀 Project Initialization
@@ -772,4 +781,22 @@ npm start
 
 ---
 
-**Next**: Proceed to `05_FRONTEND/02_LAYOUT.md` to build the application layout components.
+## 🧭 What's Next?
+
+### **📋 Frontend Development Roadmap:**
+1. **[📱 Build Layout Components](02_LAYOUT.md)** - Create app structure and navigation
+2. **[🧩 Create UI Components](03_COMPONENTS.md)** - Build reusable components  
+3. **[📄 Implement Pages](04_PAGES.md)** - Create main application pages
+4. **[🔗 API Integration](05_INTEGRATION.md)** - Connect to backend services
+
+### **📚 Study Materials:**
+- **[🖼️ UI Mockups](../02_DESIGN/02_UI_MOCKUPS.md)** - Interface design reference
+- **[📚 React Learning Resources](../RESOURCES/README.md#reactjs-resources)** - Tutorials and guides
+- **[📅 Week 5-6 Timeline](../timeline/week-05.md)** - Daily frontend development tasks
+
+### **🛟 Need Help?**
+- **Common issues?** Check troubleshooting section above
+- **Want examples?** Review the **[📚 Learning Resources](../RESOURCES/README.md)**
+- **Stuck on concepts?** Follow the **[📅 Week 5 Timeline](../timeline/week-05.md)** for guidance
+
+**Next Step**: **[📱 Build Layout Components](02_LAYOUT.md)** - Create the main application structure!

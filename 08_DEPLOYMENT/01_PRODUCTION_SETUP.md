@@ -1,5 +1,7 @@
 # Production Setup Guide - Campus Voice
 
+> **Navigation:** [📋 Main README](../README.md) | [☁️ Cloud Platforms](02_CLOUD_PLATFORMS.md) | [📊 Monitoring](03_MONITORING.md) | [📅 Week 8 Timeline](../timeline/week-08.md)
+
 ## 🎯 Overview
 
 This guide covers setting up the Campus Voice application for production deployment, including environment configuration, security hardening, performance optimization, and monitoring setup.
